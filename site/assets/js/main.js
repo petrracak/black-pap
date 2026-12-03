@@ -5,8 +5,7 @@
   /* ================== CONFIGURAÇÃO ==================
      Troque os links aqui: todos os botões de compra usam CHECKOUT_URL
      e o botão "Tirar uma dúvida" usa WHATSAPP_URL. */
-  // Black Friday 2026 usava o checkout da Hotmart: https://pay.hotmart.com/Y104660252E?off=1tuhcx2p&checkoutMode=10
-  var CHECKOUT_URL = "https://wa.me/551151995058?text=Falar%20com%20atendente";
+  var CHECKOUT_URL = "https://pay.hotmart.com/Y104660252E?off=h18g01t4&checkoutMode=10";
   var WHATSAPP_URL = "https://wa.me/551151995058?text=Falar%20com%20atendente";
   /* ================================================== */
 
